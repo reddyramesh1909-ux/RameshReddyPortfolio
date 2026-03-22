@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramesh Reddy — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ramesh Reddy — Programmer, MCA Student, and Data Science Enthusiast. Explore projects, skills, and experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-shapes" aria-hidden="true">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">R<span class="accent">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Ramesh <span class="accent">Reddy</span></h1>
+      <p class="hero-role reveal">Programmer &nbsp;|&nbsp; MCA Student &nbsp;|&nbsp; AI &amp; Data Science Enthusiast</p>
+      <p class="hero-intro reveal">
+        Aspiring professional seeking a challenging and dynamic environment to grow technical and soft skills while building a successful career.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#" class="btn btn-outline" id="downloadResume">Download Resume</a>
+      </div>
+      <div class="hero-scroll-indicator reveal">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-label reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am an <strong>MCA student</strong> with a solid background in <strong>Data Science</strong>. My academic journey has fueled a deep interest in <strong>Machine Learning, Artificial Intelligence</strong>, and <strong>Data Analytics</strong>.
+          </p>
+          <p>
+            I am passionate about solving <strong>real-world problems</strong> using data-driven approaches — from building predictive models to deriving actionable insights from complex datasets. I thrive in collaborative environments and am constantly exploring emerging technologies to broaden my skill set.
+          </p>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <span class="stat-number" data-target="5">0</span><span class="accent">+</span>
+            <span class="stat-text">Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="2">0</span><span class="accent">+</span>
+            <span class="stat-text">Certifications</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="8">0</span><span class="accent">+</span>
+            <span class="stat-text">Skills</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <h2 class="section-label reveal">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2026</span>
+            <h3>MCA</h3>
+            <p class="timeline-institution">Guru Nanak University</p>
+            <div class="timeline-score">
+              <div class="score-bar"><div class="score-fill" data-score="70"></div></div>
+              <span>70%</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024</span>
+            <h3>BSc — Data Science</h3>
+            <p class="timeline-institution">Dhruva Degree College</p>
+            <div class="timeline-score">
+              <div class="score-bar"><div class="score-fill" data-score="73"></div></div>
+              <span>73%</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2020</span>
+            <h3>Intermediate — MPC</h3>
+            <p class="timeline-institution">Ravindra Junior College</p>
+            <div class="timeline-score">
+              <div class="score-bar"><div class="score-fill" data-score="60"></div></div>
+              <span>60%</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2017</span>
+            <h3>SSC</h3>
+            <p class="timeline-institution">Akshara Sri High School</p>
+            <div class="timeline-score">
+              <div class="score-bar"><div class="score-fill" data-score="92"></div></div>
+              <span>92%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-label reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-col reveal">
+          <h3 class="skills-heading">Technical Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python Programming</span>
+            <span class="skill-tag">Machine Learning &amp; AI</span>
+            <span class="skill-tag">Statistical Analysis</span>
+            <span class="skill-tag">Data Manipulation &amp; Visualization</span>
+            <span class="skill-tag">Big Data Technologies</span>
+            <span class="skill-tag">Cloud Technologies</span>
+            <span class="skill-tag">Cyber Security</span>
+            <span class="skill-tag">Data Communication</span>
+          </div>
+        </div>
+        <div class="skills-col reveal">
+          <h3 class="skills-heading">Tools &amp; Software</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Data Visualization Tools</span>
+            <span class="skill-tag">Machine Learning Frameworks</span>
+            <span class="skill-tag">Statistical Software</span>
+            <span class="skill-tag">Big Data Tools</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-label reveal">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card reveal" id="project-bank-loan">
+          <div class="project-number">01</div>
+          <h3 class="project-title">Bank Loan Default Risk Analysis</h3>
+          <ul class="project-details">
+            <li>Performed exploratory data analysis (EDA) to identify factors influencing loan defaults</li>
+            <li>Analyzed variables like credit score, income, and debt-to-income ratio</li>
+            <li>Used statistical methods and visualizations for insight generation</li>
+            <li>Goal: Aid predictive modeling and risk mitigation strategies</li>
+          </ul>
+          <div class="project-tags">
+            <span>EDA</span><span>Python</span><span>Statistics</span><span>Visualization</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-image-forgery">
+          <div class="project-number">02</div>
+          <h3 class="project-title">Digital Image Forgery Detection</h3>
+          <ul class="project-details">
+            <li>Built a CNN-based system using transfer learning techniques</li>
+            <li>Utilized CASIA2 dataset with 12,615 images for training</li>
+            <li>Applied Error Level Analysis (ELA) for pre-processing</li>
+            <li>Achieved ~95% accuracy using MobileNetV2 architecture</li>
+          </ul>
+          <div class="project-tags">
+            <span>CNN</span><span>Transfer Learning</span><span>MobileNetV2</span><span>95% Accuracy</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="certifications">
+    <div class="container">
+      <h2 class="section-label reveal">Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 6 3 6 3s3 0 6-3v-5"/></svg>
+          </div>
+          <h3>Full Stack Data Science &amp; AI</h3>
+          <p>Naresh IT Technologies</p>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 6 3 6 3s3 0 6-3v-5"/></svg>
+          </div>
+          <h3>Python &amp; Excel</h3>
+          <p>Ludifu Academy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="interests">
+    <div class="container">
+      <h2 class="section-label reveal">Areas of Interest</h2>
+      <div class="interests-grid reveal">
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"/></svg>
+          Machine Learning &amp; AI
+        </div>
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          Big Data Analytics
+        </div>
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Data Visualization
+        </div>
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          Cloud Computing
+        </div>
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Cyber Security
+        </div>
+        <div class="interest-pill">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Ethical Data Science
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-label reveal">Get in Touch</h2>
+      <p class="contact-subtitle reveal">Have a question or want to work together? Feel free to reach out.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:reddyramesh1909@gmail.com" class="contact-card reveal" id="contact-email">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p>reddyramesh1909@gmail.com</p>
+        </a>
+        <a href="tel:+919121193029" class="contact-card reveal" id="contact-phone">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <p>+91 9121193029</p>
+        </a>
+        <a href="https://github.com/reddyramesh1909-ux" target="_blank" rel="noopener" class="contact-card reveal" id="contact-github">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </div>
+          <h3>GitHub</h3>
+          <p>reddyramesh1909-ux</p>
+        </a>
+        <a href="https://www.linkedin.com/in/ramesh-reddy-841966383/" target="_blank" rel="noopener" class="contact-card reveal" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>Ramesh Reddy</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Ramesh Reddy. Crafted with precision.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
